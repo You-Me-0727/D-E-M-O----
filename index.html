@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>A Very Important Question...</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #000000, #3a0d2f);
+            color: white;
+            text-align: center;
+            font-family: 'Georgia', serif;
+            padding-top: 100px;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 45px;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        button {
+            font-size: 22px;
+            padding: 12px 25px;
+            margin: 20px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        #yesBtn {
+            background-color: crimson;
+            color: white;
+        }
+
+        #yesBtn:hover {
+            transform: scale(1.1);
+        }
+
+        #noBtn {
+            background-color: grey;
+            color: white;
+            position: absolute;
+        }
+
+        img {
+            margin-top: 30px;
+            width: 350px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>In a world full of chaos...  
+    there is only one question that matters... </h1>
+
+    <h1>Will You Be My Valentine?</h1>
+
+    <button id="yesBtn" onclick="yesClicked()">Yes ❤️</button>
+    <button id="noBtn" onmouseover="moveNo()">No 💀</button>
+
+    <script>
+        function yesClicked() {
+    document.body.style.background = "#ffd6e8";
+    document.body.innerHTML = `
+        <h1 style="color:#ff4d88; font-size:50px;">
+            YAYYYYYY 🥹💖
+        </h1>
+        <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+        <h2 style="color:#ff4d88; margin-top:20px;">
+            You just made me the happiest person everrrr 🫶✨
+        </h2>
+        <p style="font-size:20px; color:#ff66a3;">
+            I love you more than chocolates, more than sleep,
+            and that says A LOT 💕🍫
+        </p>
+    `;
+}
+
+
+        function moveNo() {
+            var x = Math.random() * window.innerWidth;
+            var y = Math.random() * window.innerHeight;
+
+            document.getElementById('noBtn').style.left = x + "px";
+            document.getElementById('noBtn').style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
+
